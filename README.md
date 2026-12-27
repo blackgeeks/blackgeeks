@@ -18,6 +18,7 @@ Senior backend engineer with 9+ years of experience building financial, healthca
 
 ## Projects here
 
+- [ai-engineering-lab](https://github.com/blackgeeks/ai-engineering-lab): small, tested Python projects in RAG, AI agents and MCP.
 - [transaction_pipeline](https://github.com/blackgeeks/transaction_pipeline): an audio transcription service built with FastAPI and faster-whisper, with background workers, retries and SRT/VTT output.
 - [telco-churn](https://github.com/blackgeeks/telco-churn): a customer churn model served as a FastAPI prediction API.
 
